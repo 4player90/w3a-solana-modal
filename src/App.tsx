@@ -406,7 +406,7 @@ function App() {
 
       <footer className="footer">
         <a
-          href="https://github.com/Web3Auth/web3auth-pnp-examples/tree/main/web-modal-sdk/blockchain-connection-examples/solana-modal-example"
+          href="https://github.com/4player90/w3a-solana-modal"
           target="_blank"
           rel="noopener noreferrer"
         >
