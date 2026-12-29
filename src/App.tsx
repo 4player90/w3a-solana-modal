@@ -361,6 +361,8 @@ function App() {
             Sign Message
           </button>
         </div>
+        <div>
+          <button onClick={logout} className="card">
             Log Out
           </button>
         </div>
