@@ -370,13 +370,6 @@ function App() {
             Sign Message
           </button>
         </div>
-        <div>
-          <button onClick={getPrivateKey} className="card">
-            Get Private Key
-          </button>
-        </div>
-        <div>
-          <button onClick={logout} className="card">
             Log Out
           </button>
         </div>
