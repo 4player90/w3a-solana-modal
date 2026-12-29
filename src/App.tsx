@@ -9,7 +9,7 @@ import "./App.css";
 import { getDefaultExternalAdapters, getInjectedAdapters } from "@web3auth/default-solana-adapter"; // All default Solana Adapters
 import { SolanaPrivateKeyProvider } from "@web3auth/solana-provider";
 
-const clientId = "BPi5PB_UiIZ-cPz1GtV5i1I2iOSOHuimiXBI0e-Oe_u6X3oVAbCiAZOTEBtTXw4tsluTITPqA8zMsfxIKMjiqNQ"; // get from https://dashboard.web3auth.io
+const clientId = "BHV-Bo9ilDt1VZioNyDulmnbLDG9ude396Y-5S1VAYwNazcyzY-Ks0RU8JrQ2SQ5wG3Jhab_jECXhPoIvNbkcUk"; // get from https://dashboard.web3auth.io
 
 function App() {
   const [web3auth, setWeb3auth] = useState<Web3Auth | null>(null);
@@ -36,17 +36,8 @@ function App() {
 
         const web3auth = new Web3Auth({
           clientId,
-          // uiConfig refers to the whitelabeling options, which is available only on Growth Plan and above
-          // Please remove this parameter if you're on the Base Plan
+          // Whitelabel options (app name, logos, theme) need a paid Web3Auth plan, so they are left out.
           uiConfig: {
-            appName: "W3A Heroes",
-            mode: "light",
-            // loginMethodsOrder: ["apple", "google", "twitter"],
-            logoLight: "https://web3auth.io/images/web3authlog.png",
-            logoDark: "https://web3auth.io/images/web3authlogodark.png",
-            defaultLanguage: "en", // en, de, ja, ko, zh, es, fr, pt, nl
-            loginGridCol: 3,
-            primaryButton: "externalLogin", // "externalLogin" | "socialLogin" | "emailLogin"
             uxMode: "redirect",
           },
           web3AuthNetwork: WEB3AUTH_NETWORK.SAPPHIRE_MAINNET,
@@ -370,6 +361,8 @@ function App() {
             Sign Message
           </button>
         </div>
+        <div>
+          <button onClick={logout} className="card">
             Log Out
           </button>
         </div>
